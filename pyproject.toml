@@ -27,6 +27,7 @@ Documentation = "https://{user}.github.io/{repo}/"
 include = ["{lib_path}"]
 
 [tool.nbdev]
+to_meta = ["export"]
 allowed_metadata_keys = ['solveit']
 allowed_cell_metadata_keys = ['solveit_ai']
 nbs_path = "."
